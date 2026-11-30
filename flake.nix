@@ -9,6 +9,7 @@
     outputs = { self, nixpkgs, nixos-wsl, ... }: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
+        specialArgs = { inherit nixpkgs; };
         modules = [
             nixos-wsl.nixosModules.default
             ./configuration.nix
