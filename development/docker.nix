@@ -1,12 +1,10 @@
 { pkgs, ... }: {
-
-    # Enable Docker
     virtualisation.docker = {
         enable = true;
         autoPrune.enable = true;
     };
 
-    # Apply as standard
+    # Set as standard and allow for main user
     virtualisation.oci-containers.backend = "docker";
-    hardware.nvidia-container-toolkit.enable = true;
+    users.users.nixos.extraGroups = [ "docker" ];
 }
