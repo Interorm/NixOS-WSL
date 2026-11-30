@@ -1,4 +1,4 @@
-{ pkgs, nixpkgs ... }: {
+{ pkgs, nixpkgs, ... }: {
     programs.direnv = {
         enable = true;
         nix-direnv.enable = true;
