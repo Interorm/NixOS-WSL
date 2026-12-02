@@ -5,5 +5,6 @@
         ./direnv.nix
         ./utils.nix
         ./openssh.nix
+        ./claude-code.nix
     ];
 }
