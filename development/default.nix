@@ -6,5 +6,6 @@
         ./utils.nix
         ./openssh.nix
         ./claude-code.nix
+        ./vim.nix
     ];
 }
